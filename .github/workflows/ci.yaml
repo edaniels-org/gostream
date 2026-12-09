@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   linux:
-    runs-on: ubuntu-latest
+    runs-on: modal-ubuntu-latest
     strategy:
       matrix:
         go:
